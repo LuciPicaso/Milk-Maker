@@ -8943,6 +8943,74 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1034907638}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1071296532
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1071296535}
+  - component: {fileID: 1071296534}
+  - component: {fileID: 1071296533}
+  m_Layer: 0
+  m_Name: SubtitleUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1071296533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071296532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d879da34961f654ea6cb3abfd1e90a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MilkMaker.UI.IntroSubtitlePresenter
+--- !u!114 &1071296534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071296532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.UIElements.UIDocument
+  m_PanelSettings: {fileID: 11400000, guid: e7ea6a9ed9c6cd74b81519fe7185243c, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: 28afaadaeb9dc1844aa7b5fad687112f, type: 3}
+  m_SortingOrder: 50
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
+--- !u!4 &1071296535
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071296532}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.19075, y: -2.1607, z: -14.92833}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1072914327
 GameObject:
   m_ObjectHideFlags: 0
@@ -10622,6 +10690,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1299968528}
   - component: {fileID: 1299968527}
+  - component: {fileID: 1299968529}
   m_Layer: 0
   m_Name: IntroDirector
   m_TagString: Untagged
@@ -10650,6 +10719,8 @@ PlayableDirector:
     value: {fileID: 1594774698}
   - key: {fileID: -1753155293119348423, guid: 9cdfe2019cd399c40b6f21c381582903, type: 2}
     value: {fileID: 720143546}
+  - key: {fileID: 1098047155588487185, guid: 9cdfe2019cd399c40b6f21c381582903, type: 2}
+    value: {fileID: 1299968529}
   m_ExposedReferences:
     m_References:
     - 17dcd7b3b87d14d408d5bd4212a545a9: {fileID: 317344036}
@@ -10677,6 +10748,126 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1299968529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1299968526}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e52de21a22b6dd44c9cc19f810c65059, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalReceiver
+  m_Events:
+    m_Signals:
+    - {fileID: 11400000, guid: ae98e0a0e1b2af6419e3709e49b0df85, type: 2}
+    - {fileID: 11400000, guid: 56f4b86dc85490448a9a2e8aefcc307f, type: 2}
+    - {fileID: 11400000, guid: 1d309cd9ae3e7b64ba32bc49eb42f8d1, type: 2}
+    - {fileID: 11400000, guid: c6c012e9d9d927a4b9bcd7f8d077aeb8, type: 2}
+    - {fileID: 11400000, guid: 3e5d7c2e0f60e7740be4d56b69c224fc, type: 2}
+    - {fileID: 11400000, guid: 229e7be938118154aa15b0632e3b1e5d, type: 2}
+    - {fileID: 11400000, guid: 29093b729ca5cf84eb37307674b329bc, type: 2}
+    m_Events:
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1071296533}
+          m_TargetAssemblyTypeName: MilkMaker.UI.IntroSubtitlePresenter, Assembly-CSharp
+          m_MethodName: ShowBouncer
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Someone wants to talk to you
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1071296533}
+          m_TargetAssemblyTypeName: MilkMaker.UI.IntroSubtitlePresenter, Assembly-CSharp
+          m_MethodName: ShowDon
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: You screwed up milkman
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1071296533}
+          m_TargetAssemblyTypeName: MilkMaker.UI.IntroSubtitlePresenter, Assembly-CSharp
+          m_MethodName: Hide
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1071296533}
+          m_TargetAssemblyTypeName: MilkMaker.UI.IntroSubtitlePresenter, Assembly-CSharp
+          m_MethodName: ShowDon
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: You milked the wrong heifer
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1071296533}
+          m_TargetAssemblyTypeName: MilkMaker.UI.IntroSubtitlePresenter, Assembly-CSharp
+          m_MethodName: ShowDon
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: That was my daughter
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1071296533}
+          m_TargetAssemblyTypeName: MilkMaker.UI.IntroSubtitlePresenter, Assembly-CSharp
+          m_MethodName: ShowDon
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Now you owe me a quintillion liters of milk
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1071296533}
+          m_TargetAssemblyTypeName: MilkMaker.UI.IntroSubtitlePresenter, Assembly-CSharp
+          m_MethodName: ShowDon
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Prove you're the best
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!1 &1305018805
 GameObject:
   m_ObjectHideFlags: 0
@@ -16295,3 +16486,4 @@ SceneRoots:
   - {fileID: 1906136365}
   - {fileID: 1594774697}
   - {fileID: 1299968528}
+  - {fileID: 1071296535}

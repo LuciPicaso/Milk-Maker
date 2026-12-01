@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+
+    <Style src="IntroSubtitle.uss" />
+
+    <ui:VisualElement class="subtitle-root"
+                      picking-mode="Ignore">
+
+        <ui:VisualElement name="subtitle-panel"
+                          class="subtitle-panel"
+                          picking-mode="Ignore">
+
+            <ui:Label name="speaker"
+                      class="speaker"
+                      picking-mode="Ignore" />
+
+            <ui:Label name="dialogue"
+                      class="dialogue"
+                      picking-mode="Ignore" />
+
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+
+</ui:UXML>
