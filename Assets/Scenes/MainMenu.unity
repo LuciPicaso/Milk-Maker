@@ -286,7 +286,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4927bf1e16c5e5e4092910e690fc5ec3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MilkMaker.UI.MainMenuScreen
-  _gameplayScene: SampleScene
+  _gameplayScene: IntroScene
 --- !u!114 &1951421670
 MonoBehaviour:
   m_ObjectHideFlags: 0

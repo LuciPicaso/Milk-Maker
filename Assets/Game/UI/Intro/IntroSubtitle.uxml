@@ -21,4 +21,8 @@
 
     </ui:VisualElement>
 
+    <ui:VisualElement name="fade-overlay"
+                  class="fade-overlay"
+                  picking-mode="Ignore" />
+
 </ui:UXML>
