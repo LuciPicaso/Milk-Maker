@@ -49,7 +49,8 @@ namespace MilkMaker.Tutorial
         {
             if (_profile == null ||
                 _player == null ||
-                _itemHolder == null)
+                _itemHolder == null||
+                _bucket == null)
             {
                 Debug.LogError(
                     "[Tutorial] Invalid configuration.",
@@ -96,7 +97,7 @@ namespace MilkMaker.Tutorial
                 case TutorialState.PickUpBucket:
 
                     if (_pickupSatisfied)
-                        Complete();
+                        SetState(TutorialState.PlaceBucket);
 
                     break;
 

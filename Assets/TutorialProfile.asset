@@ -23,3 +23,12 @@ MonoBehaviour:
   _pickUpBucket:
     Dialogue: Grab that bucket.
     Hint: LMB - Pick up bucket
+  _placeBucket:
+    Dialogue: Put it under the cow.
+    Hint: LMB - Place bucket
+  _milking:
+    Dialogue: You know how to do this, don't you?
+    Hint: LMB - Milk the cow until the bucket is full
+  _collectBucket:
+    Dialogue: Good. Now take the bucket.
+    Hint: LMB - Collect the full bucket
