@@ -4954,6 +4954,7 @@ MonoBehaviour:
   _profile: {fileID: 11400000, guid: bf5871f27ae6927449775a20f856ba91, type: 2}
   _player: {fileID: 6903757904468829268}
   _itemHolder: {fileID: 6903757904468829267}
+  _bucket: {fileID: 7308414709784892754}
   _debug: 0
 --- !u!4 &958265963
 Transform:
@@ -10526,17 +10527,37 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _onPickedUp.m_PersistentCalls.m_Calls.Array.size
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _onPickedUp.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 958265962}
+    - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _onPickedUp.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 958265962}
+    - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: NotifyBucketPlaced
+      objectReference: {fileID: 0}
     - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _onPickedUp.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
@@ -10546,8 +10567,16 @@ PrefabInstance:
       value: NotifyBucketPickedUp
       objectReference: {fileID: 0}
     - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MilkMaker.Tutorial.TutorialController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _onPickedUp.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: MilkMaker.Tutorial.TutorialController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _onPickedUp.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName

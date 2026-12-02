@@ -10,6 +10,9 @@ namespace MilkMaker.Tutorial
         Introduction,
         Movement,
         PickUpBucket,
+        PlaceBucket,
+        Milking,
+        CollectBucket,
         Completed
     }
 
@@ -20,6 +23,7 @@ namespace MilkMaker.Tutorial
         [SerializeField] private TutorialProfile _profile;
         [SerializeField] private Transform _player;
         [SerializeField] private ItemHolder _itemHolder;
+        [SerializeField] private Bucket _bucket;
 
 #if UNITY_EDITOR
         [Header("Debug")]
@@ -31,6 +35,9 @@ namespace MilkMaker.Tutorial
 
         private bool _movementSatisfied;
         private bool _pickupSatisfied;
+        private bool _placedSatisfied;
+        private bool _milkingSatisfied;
+        private bool _collectSatisfied;
 
         public TutorialState CurrentState { get; private set; }
 
@@ -53,7 +60,9 @@ namespace MilkMaker.Tutorial
             }
 
             _startPosition = _player.position;
-            _pickupSatisfied = _itemHolder.HasItem;
+            _pickupSatisfied = _itemHolder.HeldBucket == _bucket;
+
+            _bucket.OnMilkChanged += HandleMilkChanged;
 
             SetState(TutorialState.Introduction);
         }
@@ -90,6 +99,27 @@ namespace MilkMaker.Tutorial
                         Complete();
 
                     break;
+
+                case TutorialState.PlaceBucket:
+
+                    if (_placedSatisfied)
+                        SetState(TutorialState.Milking);
+
+                    break;
+
+                case TutorialState.Milking:
+
+                    if (_milkingSatisfied)
+                        SetState(TutorialState.CollectBucket);
+
+                    break;
+
+                case TutorialState.CollectBucket:
+
+                    if (_collectSatisfied)
+                        Complete();
+
+                    break;
             }
         }
 
@@ -111,13 +141,47 @@ namespace MilkMaker.Tutorial
         public void NotifyBucketPickedUp()
         {
             if (!isActiveAndEnabled ||
+                _bucket == null ||
                 _itemHolder == null ||
-                !_itemHolder.HasItem)
+                _itemHolder.HeldBucket != _bucket)
             {
                 return;
             }
 
             _pickupSatisfied = true;
+
+            if (_milkingSatisfied && _bucket.IsFull)
+                _collectSatisfied = true;
+        }
+
+        public void NotifyBucketPlaced()
+        {
+            if (!isActiveAndEnabled ||
+                _bucket == null ||
+                _bucket.CurrentSocket == null)
+            {
+                return;
+            }
+
+            _placedSatisfied = true;
+
+            if (_bucket.IsFull)
+                _milkingSatisfied = true;
+        }
+
+        private void HandleMilkChanged(double amount)
+        {
+            if (_bucket.CurrentSocket != null &&
+                _bucket.IsFull)
+            {
+                _milkingSatisfied = true;
+            }
+        }
+
+        private void OnDisable()
+        {
+            if (_bucket != null)
+                _bucket.OnMilkChanged -= HandleMilkChanged;
         }
 
         private void SetState(TutorialState state)
