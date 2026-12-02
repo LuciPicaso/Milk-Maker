@@ -82,6 +82,15 @@ namespace MilkMaker.Tutorial
                 CheckMovement();
             }
 
+            Keyboard keyboard = Keyboard.current;
+
+            if (keyboard != null &&
+                keyboard.f1Key.wasPressedThisFrame)
+            {
+                SkipTutorial();
+                return;
+            }
+
             switch (CurrentState)
             {
                 case TutorialState.Introduction:
@@ -198,7 +207,7 @@ namespace MilkMaker.Tutorial
             if (_bucket.IsFull)
                 _milkingSatisfied = true;
         }
-        
+
         public void NotifyMilkPoured()
         {
             if (!isActiveAndEnabled ||
