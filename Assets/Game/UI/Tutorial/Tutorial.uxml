@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+
+    <Style src="Tutorial.uss" />
+
+    <ui:VisualElement class="tutorial-root"
+                      picking-mode="Ignore">
+
+        <ui:VisualElement name="tutorial-panel"
+                          class="tutorial-panel"
+                          picking-mode="Ignore">
+
+            <ui:Label text="BOUNCER"
+                      class="speaker"
+                      picking-mode="Ignore" />
+
+            <ui:Label name="dialogue"
+                      class="dialogue"
+                      picking-mode="Ignore" />
+
+            <ui:Label name="hint"
+                      class="hint"
+                      picking-mode="Ignore" />
+
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+
+</ui:UXML>

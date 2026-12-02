@@ -61,13 +61,13 @@ MonoBehaviour:
     m_Value: 1
   widthPixelation:
     m_OverrideState: 1
-    m_Value: 390
+    m_Value: 2629
   heightPixelation:
     m_OverrideState: 1
-    m_Value: 180
+    m_Value: 921
   colorPrecision:
     m_OverrideState: 1
-    m_Value: 32
+    m_Value: 29
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83,7 +83,6 @@ MonoBehaviour:
   components:
   - {fileID: -5294498523420546380}
   - {fileID: 172655355393597491}
-  - {fileID: -6655046514639216602}
 --- !u!114 &172655355393597491
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -102,7 +101,7 @@ MonoBehaviour:
     m_Value: 1
   patternIndex:
     m_OverrideState: 0
-    m_Value: 0
+    m_Value: 19
   ditherThreshold:
     m_OverrideState: 0
     m_Value: 1
