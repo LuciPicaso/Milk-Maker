@@ -1,6 +1,7 @@
 using System;
 using MilkMaker.Items;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace MilkMaker.Tutorial
 {
@@ -13,6 +14,9 @@ namespace MilkMaker.Tutorial
         PlaceBucket,
         Milking,
         CollectBucket,
+        DeliverMilk,
+        PurchaseUpgrade,
+        Farewell,
         Completed
     }
 
@@ -38,6 +42,8 @@ namespace MilkMaker.Tutorial
         private bool _placedSatisfied;
         private bool _milkingSatisfied;
         private bool _collectSatisfied;
+        private bool _deliverySatisfied;
+        private bool _purchaseSatisfied;
 
         public TutorialState CurrentState { get; private set; }
 
@@ -118,6 +124,29 @@ namespace MilkMaker.Tutorial
                 case TutorialState.CollectBucket:
 
                     if (_collectSatisfied)
+                        SetState(TutorialState.DeliverMilk);
+
+                    break;
+
+                case TutorialState.DeliverMilk:
+
+                    if (_deliverySatisfied)
+                        SetState(TutorialState.PurchaseUpgrade);
+
+                    break;
+
+                case TutorialState.PurchaseUpgrade:
+
+                    if (_purchaseSatisfied)
+                        SetState(TutorialState.Farewell);
+
+                    break;
+
+                case TutorialState.Farewell:
+
+                    _stateTime += Time.deltaTime;
+
+                    if (_stateTime >= _profile.FarewellDuration)
                         Complete();
 
                     break;
@@ -168,6 +197,39 @@ namespace MilkMaker.Tutorial
 
             if (_bucket.IsFull)
                 _milkingSatisfied = true;
+        }
+        
+        public void NotifyMilkPoured()
+        {
+            if (!isActiveAndEnabled ||
+                !_collectSatisfied ||
+                _itemHolder.HeldBucket != _bucket ||
+                !_bucket.IsEmpty)
+            {
+                return;
+            }
+
+            _deliverySatisfied = true;
+        }
+
+        public void NotifyUpgradePurchased()
+        {
+            if (!isActiveAndEnabled)
+                return;
+
+            _purchaseSatisfied = true;
+        }
+
+        public void SkipTutorial()
+        {
+            if (!isActiveAndEnabled ||
+                CurrentState == TutorialState.Inactive ||
+                CurrentState == TutorialState.Completed)
+            {
+                return;
+            }
+
+            Complete();
         }
 
         private void HandleMilkChanged(double amount)

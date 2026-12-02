@@ -8209,6 +8209,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 958265962}
+        m_TargetAssemblyTypeName: MilkMaker.Tutorial.TutorialController, Assembly-CSharp
+        m_MethodName: NotifyUpgradePurchased
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _economy: {fileID: 1944014007}
   _profiles:
   - {fileID: 11400000, guid: 17597735005191e45bc54bce71a816d3, type: 2}
@@ -10412,6 +10424,62 @@ PrefabInstance:
       propertyPath: _holder
       value: 
       objectReference: {fileID: 6903757904468829267}
+    - target: {fileID: 3688209046004062147, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onPoured.m_PersistentCalls.m_Calls.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3688209046004062147, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onPoured.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3688209046004062147, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onPoured.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 958265962}
+    - target: {fileID: 3688209046004062147, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onPoured.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3688209046004062147, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onPoured.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: NotifyMilkPoured
+      objectReference: {fileID: 0}
+    - target: {fileID: 3688209046004062147, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onPoured.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: MilkMaker.Tutorial.TutorialController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3688209046004062147, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onPoured.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4020844568408787575, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onInteract.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4020844568408787575, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4020844568408787575, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 958265961}
+    - target: {fileID: 4020844568408787575, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4020844568408787575, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4020844568408787575, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MilkMaker.Production.MilkCan, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4020844568408787575, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 5415023989768418204, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.85

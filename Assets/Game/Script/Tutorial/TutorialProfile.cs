@@ -24,6 +24,11 @@ namespace MilkMaker.Tutorial
         [SerializeField, Min(0.1f)]
         private float _movementDistance = 2f;
 
+        [SerializeField, Min(0.1f)]
+        private float _farewellDuration = 3.5f;
+
+        public float FarewellDuration => _farewellDuration;
+
         [Header("Dialogue")]
         [SerializeField]
         private TutorialLine _introduction = new()
@@ -66,6 +71,26 @@ namespace MilkMaker.Tutorial
             Hint = "LMB - Collect the full bucket"
         };
 
+        [SerializeField]
+        private TutorialLine _deliverMilk = new()
+        {
+            Dialogue = "Bring the milk to the conveyor.",
+            Hint = "LMB - Pour milk into the can"
+        };
+
+        [SerializeField]
+        private TutorialLine _purchaseUpgrade = new()
+        {
+            Dialogue = "Work smarter, not harder.",
+            Hint = "Earn enough milk and purchase an upgrade"
+        };
+
+        [SerializeField]
+        private TutorialLine _farewell = new()
+        {
+            Dialogue = "One quintillion. Don't make Don wait."
+        };
+
         public float IntroductionDuration =>
             _introductionDuration;
 
@@ -82,6 +107,9 @@ namespace MilkMaker.Tutorial
                 TutorialState.PlaceBucket => _placeBucket,
                 TutorialState.Milking => _milking,
                 TutorialState.CollectBucket => _collectBucket,
+                TutorialState.DeliverMilk => _deliverMilk,
+                TutorialState.PurchaseUpgrade => _purchaseUpgrade,
+                TutorialState.Farewell => _farewell,
                 _ => default
             };
         }

@@ -64,12 +64,11 @@ namespace MilkMaker.UI
             TutorialLine line = _tutorial.Profile.GetLine(state);
 
             _dialogue.text = line.Dialogue;
-            _hint.text = line.Hint;
+            _hint.text = string.IsNullOrEmpty(line.Hint)
+                ? "F1 - Skip tutorial"
+                : $"{line.Hint}\nF1 - Skip tutorial";
 
-            _hint.style.display =
-                string.IsNullOrEmpty(line.Hint)
-                    ? DisplayStyle.None
-                    : DisplayStyle.Flex;
+            _hint.style.display = DisplayStyle.Flex;
 
             _panel.style.display = DisplayStyle.Flex;
         }
