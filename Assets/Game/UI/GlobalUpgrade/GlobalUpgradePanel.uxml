@@ -28,7 +28,7 @@
                 <ui:Label name="level" text="LEVEL 0" class="level" />
             </ui:VisualElement>
             <ui:Label name="price" text="--" class="price" />
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy" text="BUY" class="buy" />
         </ui:VisualElement>
 
         <ui:VisualElement name="upgrade-1" class="upgrade-row">
@@ -37,7 +37,7 @@
                 <ui:Label name="level" text="LEVEL 0" class="level" />
             </ui:VisualElement>
             <ui:Label name="price" text="--" class="price" />
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy" text="BUY" class="buy" />
         </ui:VisualElement>
 
         <ui:VisualElement name="upgrade-2" class="upgrade-row">
@@ -46,7 +46,7 @@
                 <ui:Label name="level" text="1 / 8" class="level" />
             </ui:VisualElement>
             <ui:Label name="price" text="--" class="price" />
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy" text="BUY" class="buy" />
         </ui:VisualElement>
 
         <ui:VisualElement name="upgrade-3" class="upgrade-row">
@@ -55,7 +55,7 @@
                 <ui:Label name="level" text="LEVEL 0" class="level" />
             </ui:VisualElement>
             <ui:Label name="price" text="--" class="price" />
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy" text="BUY" class="buy" />
         </ui:VisualElement>
 
         <ui:VisualElement name="upgrade-4" class="upgrade-row">
@@ -64,7 +64,7 @@
                 <ui:Label name="level" text="LEVEL 0" class="level" />
             </ui:VisualElement>
             <ui:Label name="price" text="--" class="price" />
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy" text="BUY" class="buy" />
         </ui:VisualElement>
 
         <ui:Label text="COW MAFIA INDUSTRIES"

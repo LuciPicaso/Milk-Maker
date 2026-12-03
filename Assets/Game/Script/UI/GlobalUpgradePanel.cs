@@ -32,6 +32,7 @@ namespace MilkMaker.UI
             public Label Name;
             public Label Level;
             public Label Price;
+            public Label Buy;
         }
 
         private UpgradeRow[] _rows;
@@ -89,7 +90,8 @@ namespace MilkMaker.UI
                 {
                     Name = row.Q<Label>("upgrade-name"),
                     Level = row.Q<Label>("level"),
-                    Price = row.Q<Label>("price")
+                    Price = row.Q<Label>("price"),
+                    Buy = row.Q<Label>("buy")
                 };
             }
         }
@@ -146,12 +148,15 @@ namespace MilkMaker.UI
             GlobalUpgradeStation station,
             int cowCount)
         {
-            if (row == null ||
-                station == null ||
+            if (row == null)
+                return;
+
+            if (station == null ||
                 station.Upgrades != _upgrades ||
                 station.Profile == null ||
                 station.Profile.IsStallUpgrade)
             {
+                SetBuyState(row, false);
                 return;
             }
 
@@ -165,24 +170,45 @@ namespace MilkMaker.UI
                 row.Level,
                 profile.Type == UpgradeType.CowUnlock
                     ? $"{cowCount} / {UpgradeService.MaxStalls}"
-                    : $"LEVEL {level}");
+                    : $"LEVEL {level}/{profile.MaxLevel}");
 
             if (level >= profile.MaxLevel)
             {
                 SetText(row.Price, "MAX");
                 SetAvailability(row.Price, true);
+                SetBuyState(row, false, true);
                 return;
             }
 
             double price = _upgrades.GetPrice(profile);
 
+            bool available = _upgrades.CanPurchase(profile);
+
             SetText(
                 row.Price,
                 $"{MilkFormatter.Format(price)} L");
 
-            SetAvailability(
-                row.Price,
-                _upgrades.CanPurchase(profile));
+            SetAvailability(row.Price, available);
+            SetBuyState(row, available);
+        }
+        
+        private static void SetBuyState(
+            UpgradeRow row,
+            bool available,
+            bool maxLevel = false)
+        {
+            if (row.Buy == null)
+                return;
+
+            SetText(row.Buy, maxLevel ? "MAX" : "BUY");
+
+            row.Buy.EnableInClassList(
+                "buy-disabled",
+                !available && !maxLevel);
+
+            row.Buy.EnableInClassList(
+                "buy-max",
+                maxLevel);
         }
 
         private static void SetText(
