@@ -8,16 +8,9 @@
 
             <ui:VisualElement class="header">
                 <ui:Label name="cow-name"
-                          text="COW 01"
+                          text="COW 1"
                           class="cow-name" />
-
-                <ui:Label name="status"
-                          text="ONLINE"
-                          class="status" />
             </ui:VisualElement>
-
-            <ui:Label text="PRODUCTION"
-                      class="caption" />
 
             <ui:Label name="income"
                       text="0 L/s"
@@ -46,7 +39,9 @@
                       text="100 L"
                       class="price" />
 
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy"
+                text="BUY"
+                class="buy" />
 
         </ui:VisualElement>
 
@@ -67,7 +62,9 @@
                       text="2.5 K L"
                       class="price" />
 
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy"
+                text="BUY"
+                class="buy" />
 
         </ui:VisualElement>
 
@@ -88,13 +85,11 @@
                       text="500 B L"
                       class="price" />
 
-            <ui:Label text="+" class="buy" />
+            <ui:Label name="buy"
+                text="BUY"
+                class="buy" />
 
         </ui:VisualElement>
-
-        <ui:Label text="COW MAFIA INDUSTRIES"
-                  class="footer" />
-
     </ui:VisualElement>
 
 </ui:UXML>

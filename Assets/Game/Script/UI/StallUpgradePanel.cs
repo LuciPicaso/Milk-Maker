@@ -37,6 +37,7 @@ namespace MilkMaker.UI
             public Label Name;
             public Label Level;
             public Label Price;
+            public Label Buy;
         }
 
         private UpgradeRow[] _rows;
@@ -96,7 +97,8 @@ namespace MilkMaker.UI
                 {
                     Name = row.Q<Label>("upgrade-name"),
                     Level = row.Q<Label>("level"),
-                    Price = row.Q<Label>("price")
+                    Price = row.Q<Label>("price"),
+                    Buy = row.Q<Label>("buy")
                 };
             }
         }
@@ -174,11 +176,14 @@ namespace MilkMaker.UI
             int stallId,
             bool occupied)
         {
-            if (row == null ||
-                station == null ||
+            if (row == null)
+                return;
+
+            if (station == null ||
                 station.Stall != _stall ||
                 station.Profile == null)
             {
+                SetBuyState(row, false);
                 return;
             }
 
@@ -189,12 +194,16 @@ namespace MilkMaker.UI
                 stallId);
 
             SetText(row.Name, profile.DisplayName);
-            SetText(row.Level, $"LEVEL {level}");
+
+            SetText(
+                row.Level,
+                $"LEVEL {level}/{profile.MaxLevel}");
 
             if (!occupied)
             {
                 SetText(row.Price, "LOCKED");
                 SetAvailability(row.Price, false);
+                SetBuyState(row, false);
                 return;
             }
 
@@ -202,6 +211,7 @@ namespace MilkMaker.UI
             {
                 SetText(row.Price, "MAX");
                 SetAvailability(row.Price, true);
+                SetBuyState(row, false, true);
                 return;
             }
 
@@ -209,13 +219,15 @@ namespace MilkMaker.UI
                 profile,
                 stallId);
 
+            bool available =
+                _upgrades.CanPurchase(profile, stallId);
+
             SetText(
                 row.Price,
                 $"{MilkFormatter.Format(price)} L");
 
-            SetAvailability(
-                row.Price,
-                _upgrades.CanPurchase(profile, stallId));
+            SetAvailability(row.Price, available);
+            SetBuyState(row, available);
         }
 
         private static void SetText(
@@ -240,6 +252,27 @@ namespace MilkMaker.UI
             label.EnableInClassList(
                 "unavailable",
                 !available);
+        }
+
+        private static void SetBuyState(
+            UpgradeRow row,
+            bool available,
+            bool maxLevel = false)
+        {
+            if (row.Buy == null)
+                return;
+
+            SetText(
+                row.Buy,
+                maxLevel ? "MAX" : "BUY");
+
+            row.Buy.EnableInClassList(
+                "buy-disabled",
+                !available && !maxLevel);
+
+            row.Buy.EnableInClassList(
+                "buy-max",
+                maxLevel);
         }
     }
 }

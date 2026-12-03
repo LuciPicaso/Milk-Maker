@@ -109,21 +109,35 @@
 }
 
 .buy {
-    width: 38px;
+    width: 76px;
     height: 38px;
 
-    background-color: #776039;
+    flex-shrink: 0;
+
+    background-color: #3e6542;
 
     border-width: 2px;
-    border-color: #a28b5c;
+    border-color: #86a66b;
 
-    color: #ead8b3;
+    color: #e4f0db;
 
-    font-size: 26px;
+    font-size: 19px;
+
     -unity-font-style: bold;
     -unity-text-align: middle-center;
 }
 
+.buy-disabled {
+    background-color: #343831;
+    border-color: #51564d;
+    color: #82877e;
+}
+
+.buy-max {
+    background-color: #514a32;
+    border-color: #a28b5c;
+    color: #ead8b3;
+}
 .footer {
     flex-grow: 1;
 
