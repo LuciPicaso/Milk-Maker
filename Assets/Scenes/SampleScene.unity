@@ -351,7 +351,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5050239576623714850, guid: 177b77eb95914f44daf61dff302e56de, type: 3}
       propertyPath: _onSlapped.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_StringArgument
-      value: 
+      value: Slap
       objectReference: {fileID: 0}
     - target: {fileID: 5050239576623714850, guid: 177b77eb95914f44daf61dff302e56de, type: 3}
       propertyPath: _onSlapped.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
