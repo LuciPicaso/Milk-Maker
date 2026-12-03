@@ -1147,7 +1147,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d1c857afbd5f00e4e8f76a155fdcc01d, type: 2}
+  - {fileID: 2100000, guid: b92f5a37f9d810c48af81b59b3cf6b9b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1225,7 +1225,7 @@ LineRenderer:
     numCapVertices: 0
     alignment: 0
     textureMode: 0
-    textureScale: {x: 1, y: 1}
+    textureScale: {x: 27.85, y: 0.87}
     shadowBias: 0.5
     generateLightingData: 0
   m_UseWorldSpace: 0
@@ -2131,6 +2131,12 @@ MonoBehaviour:
   - Profile: {fileID: 11400000, guid: 67cf2d3b854bc5848ae40ac9b399f425, type: 2}
     RequiredLevel: 1
     Target: {fileID: 1067348711}
+  - Profile: {fileID: 11400000, guid: 67cf2d3b854bc5848ae40ac9b399f425, type: 2}
+    RequiredLevel: 3
+    Target: {fileID: 2090236064}
+  - Profile: {fileID: 11400000, guid: 67cf2d3b854bc5848ae40ac9b399f425, type: 2}
+    RequiredLevel: 5
+    Target: {fileID: 741811351}
   _debug: 1
 --- !u!4 &396731460
 Transform:
@@ -3230,7 +3236,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d1c857afbd5f00e4e8f76a155fdcc01d, type: 2}
+  - {fileID: 2100000, guid: b92f5a37f9d810c48af81b59b3cf6b9b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3308,7 +3314,7 @@ LineRenderer:
     numCapVertices: 0
     alignment: 0
     textureMode: 0
-    textureScale: {x: 1, y: 1}
+    textureScale: {x: 27.85, y: 0.87}
     shadowBias: 0.5
     generateLightingData: 0
   m_UseWorldSpace: 0
@@ -9969,7 +9975,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d1c857afbd5f00e4e8f76a155fdcc01d, type: 2}
+  - {fileID: 2100000, guid: b92f5a37f9d810c48af81b59b3cf6b9b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10047,7 +10053,7 @@ LineRenderer:
     numCapVertices: 0
     alignment: 0
     textureMode: 0
-    textureScale: {x: 1, y: 1}
+    textureScale: {x: 27.85, y: 0.87}
     shadowBias: 0.5
     generateLightingData: 0
   m_UseWorldSpace: 0
@@ -10126,7 +10132,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d1c857afbd5f00e4e8f76a155fdcc01d, type: 2}
+  - {fileID: 2100000, guid: b92f5a37f9d810c48af81b59b3cf6b9b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10204,7 +10210,7 @@ LineRenderer:
     numCapVertices: 0
     alignment: 0
     textureMode: 0
-    textureScale: {x: 1, y: 1}
+    textureScale: {x: 27.85, y: 0.87}
     shadowBias: 0.5
     generateLightingData: 0
   m_UseWorldSpace: 0
@@ -10795,7 +10801,7 @@ ParticleSystemRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: e823cd5b5d27c0f4b8256e7c12ee3e6d, type: 2}
+  - {fileID: 2100000, guid: b92f5a37f9d810c48af81b59b3cf6b9b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11480,7 +11486,7 @@ ParticleSystem:
   ShapeModule:
     serializedVersion: 6
     enabled: 1
-    type: 10
+    type: 0
     angle: 25
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
@@ -19587,7 +19593,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d1c857afbd5f00e4e8f76a155fdcc01d, type: 2}
+  - {fileID: 2100000, guid: b92f5a37f9d810c48af81b59b3cf6b9b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -19665,7 +19671,7 @@ LineRenderer:
     numCapVertices: 0
     alignment: 0
     textureMode: 0
-    textureScale: {x: 1, y: 1}
+    textureScale: {x: 27.85, y: 0.87}
     shadowBias: 0.5
     generateLightingData: 0
   m_UseWorldSpace: 0
@@ -19980,7 +19986,7 @@ LineRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d1c857afbd5f00e4e8f76a155fdcc01d, type: 2}
+  - {fileID: 2100000, guid: b92f5a37f9d810c48af81b59b3cf6b9b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -20058,7 +20064,7 @@ LineRenderer:
     numCapVertices: 0
     alignment: 0
     textureMode: 0
-    textureScale: {x: 1, y: 1}
+    textureScale: {x: 27.85, y: 0.87}
     shadowBias: 0.5
     generateLightingData: 0
   m_UseWorldSpace: 0

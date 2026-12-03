@@ -114,7 +114,7 @@ namespace MilkMaker.Economy
             if (!Application.isPlaying)
                 return;
 
-            AddMilk(100000000000000d);
+            AddMilk(5000000000000000d);
 
             Debug.Log(
                 $"[MilkEconomy] Balance: " +
