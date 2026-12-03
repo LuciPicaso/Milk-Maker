@@ -14,9 +14,6 @@ namespace MilkMaker.Items
         [SerializeField] private Renderer _milkRenderer;
         [SerializeField] private Material[] _materials;
 
-        [SerializeField] private float _minScale = 0.6f;
-        [SerializeField] private float _maxScale = 1f;
-
         private Bucket _bucket;
         private UpgradeService _upgrades;
 
@@ -65,8 +62,7 @@ namespace MilkMaker.Items
             if (_milkRenderer == null ||
                 _qualityProfile == null ||
                 _materials == null ||
-                _materials.Length == 0
-                )
+                _materials.Length == 0)
             {
                 return;
             }

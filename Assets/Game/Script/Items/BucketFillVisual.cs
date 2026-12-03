@@ -12,6 +12,10 @@ namespace MilkMaker.Items
         [SerializeField] private Transform _emptyPoint;
         [SerializeField] private Transform _fullPoint;
 
+        [Header("Surface Scale")]
+        [SerializeField] private Vector2 _emptyScale = new(0.6f, 0.6f);
+        [SerializeField] private Vector2 _fullScale = new(1f, 1f);
+
         private Bucket _bucket;
         private UpgradeService _upgrades;
 
@@ -73,10 +77,24 @@ namespace MilkMaker.Items
                 return;
             }
 
+            float fill01 = _bucket.Fill01;
+
             _milkSurface.localPosition = Vector3.Lerp(
                 _emptyPoint.localPosition,
                 _fullPoint.localPosition,
-                _bucket.Fill01);
+                fill01);
+
+            Vector2 scale = Vector2.Lerp(
+                _emptyScale,
+                _fullScale,
+                fill01);
+
+            Vector3 localScale = _milkSurface.localScale;
+
+            localScale.x = scale.x;
+            localScale.z = scale.y;
+
+            _milkSurface.localScale = localScale;
 
             bool visible = !_bucket.IsEmpty;
 
