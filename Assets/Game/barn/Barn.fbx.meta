@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 6ef0db3e590650f4d8314e2bc3781f8e
+guid: 2a08643654673d84e90636c2de76d09e
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
@@ -7,28 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Doors
-    second: {fileID: 2100000, guid: 92b5eb025689a5e48bffda83ab5e425d, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Roof
-    second: {fileID: 2100000, guid: 169b18d831c4d2140b2be027b626ea41, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Walls
-    second: {fileID: 2100000, guid: a5f4dbbfd57756b4ab3623f5d0734064, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: White
-    second: {fileID: 2100000, guid: 7fc61763b283f3045a15dead516680c1, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Wood
-    second: {fileID: 2100000, guid: 5844ca7f0b9dbe04f87711c06537d1b6, type: 2}
+      name: Material.001
+    second: {fileID: 2100000, guid: ce3afbf0b6ae96648b7f1a6bb84ac091, type: 2}
   materials:
     materialImportMode: 1
     materialName: 0
