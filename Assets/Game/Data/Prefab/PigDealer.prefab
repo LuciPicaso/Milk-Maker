@@ -209,6 +209,7 @@ GameObject:
   m_Component:
   - component: {fileID: 503488815247692174}
   - component: {fileID: 8897192598163180029}
+  - component: {fileID: 2104537241317033153}
   m_Layer: 0
   m_Name: PigDealer
   m_TagString: Untagged
@@ -281,6 +282,28 @@ MonoBehaviour:
   _profile: {fileID: 11400000, guid: d4da09ef9ca65c843b05e4df59cc8c2b, type: 2}
   _offerVisual: {fileID: 3989974783994523497}
   _debug: 0
+--- !u!95 &2104537241317033153
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1973059151561139947}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a3bc70aee8ebe21449074586362b51b9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2980635321186757777
 GameObject:
   m_ObjectHideFlags: 0
