@@ -15,9 +15,9 @@ MonoBehaviour:
   _displayName: BlackHole
   _type: 3
   _basePrice: 10000000000000
-  _priceGrowth: 5
+  _priceGrowth: 10
   _maxLevel: 5
-  _valuePerLevel: 3
+  _valuePerLevel: 4
   _milestoneStep: 10
   _milestoneMultiplier: 2
   _qualityMultipliers:
