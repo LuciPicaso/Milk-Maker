@@ -33,6 +33,32 @@
 
             </ui:VisualElement>
 
+            <ui:VisualElement class="statistics-row">
+
+                <ui:VisualElement class="statistics-card">
+
+                    <ui:Label text="PLAYTIME"
+                            class="caption" />
+
+                    <ui:Label name="playtime"
+                            text="00:00"
+                            class="statistics-value" />
+
+                </ui:VisualElement>
+
+                <ui:VisualElement class="statistics-card">
+
+                    <ui:Label text="TOTAL CLICKS"
+                            class="caption" />
+
+                    <ui:Label name="total-clicks"
+                            text="0"
+                            class="statistics-value" />
+
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+
             <ui:Button name="restart-button"
                        text="PLAY AGAIN"
                        class="menu-button primary-button" />

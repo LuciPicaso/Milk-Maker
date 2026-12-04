@@ -121,3 +121,30 @@
 
     -unity-text-align: middle-center;
 }
+
+.statistics-row {
+    flex-direction: row;
+    margin-bottom: 16px;
+}
+
+.statistics-card {
+    flex-grow: 1;
+    flex-basis: 0;
+
+    padding: 12px;
+    margin-left: 4px;
+    margin-right: 4px;
+
+    background-color: #1b2517;
+
+    border-width: 2px;
+    border-color: #56634c;
+}
+
+.statistics-value {
+    font-size: 32px;
+    color: #b5ec91;
+
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}

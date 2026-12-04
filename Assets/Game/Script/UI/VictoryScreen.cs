@@ -3,6 +3,8 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 using UnityEngine.Events;
+using MilkMaker.Statistics;
+using System.ComponentModel.Design.Serialization;
 
 namespace MilkMaker.UI
 {
@@ -15,6 +17,7 @@ namespace MilkMaker.UI
 
         [Header("Dependencies")]
         [SerializeField] private MilkEconomy _economy;
+        [SerializeField] private RunStatistics _statistics;
 
         [Header("Gameplay Behaviours")]
         [SerializeField] private Behaviour[] _disableOnVictory;
@@ -26,6 +29,8 @@ namespace MilkMaker.UI
 
         private VisualElement _screen;
         private Label _finalBalance;
+        private Label _playtime;
+        private Label _totalClicks;
 
         private Button _restartButton;
         private Button _exitButton;
@@ -52,6 +57,9 @@ namespace MilkMaker.UI
             _finalBalance =
                 root?.Q<Label>("final-balance");
 
+            _playtime = root?.Q<Label>("playtime");
+            _totalClicks = root?.Q<Label>("total-clicks");
+
             _restartButton =
                 root?.Q<Button>("restart-button");
 
@@ -65,7 +73,10 @@ namespace MilkMaker.UI
                 _finalBalance == null ||
                 _restartButton == null ||
                 _menuButton == null ||
-                _exitButton == null)
+                _exitButton == null ||
+                _statistics == null ||
+                _playtime == null ||
+                _totalClicks == null)
             {
                 Debug.LogError(
                     "[VictoryScreen] Invalid configuration.",
@@ -102,6 +113,18 @@ namespace MilkMaker.UI
             }
 
             _hasWon = true;
+
+            _statistics.Finish();
+
+            System.TimeSpan elapsed =
+                System.TimeSpan.FromSeconds(
+                    _statistics.ElapsedSeconds);
+
+            _playtime.text =
+                $"{(long)elapsed.TotalMinutes:00}:{elapsed.Seconds:00}";
+
+            _totalClicks.text =
+                _statistics.TotalClicks.ToString("N0");
 
             _finalBalance.text =
                 $"{MilkFormatter.Format(_economy.Balance)} L";

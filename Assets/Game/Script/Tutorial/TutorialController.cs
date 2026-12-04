@@ -200,7 +200,8 @@ namespace MilkMaker.Tutorial
         {
             if (!isActiveAndEnabled ||
                 _bucket == null ||
-                _bucket.CurrentSocket == null)
+                _bucket.CurrentSocket == null ||
+                !_bucket.CurrentSocket.AllowsManualMilking)
             {
                 return;
             }
@@ -247,6 +248,7 @@ namespace MilkMaker.Tutorial
         private void HandleMilkChanged(double amount)
         {
             if (_bucket.CurrentSocket != null &&
+                _bucket.CurrentSocket.AllowsManualMilking &&
                 _bucket.IsFull)
             {
                 _milkingSatisfied = true;
