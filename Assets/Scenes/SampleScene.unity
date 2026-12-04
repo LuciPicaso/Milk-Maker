@@ -31215,6 +31215,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ConveyorSystem
       objectReference: {fileID: 0}
+    - target: {fileID: 8872770244150863579, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: _holder
+      value: 
+      objectReference: {fileID: 6903757904468829267}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

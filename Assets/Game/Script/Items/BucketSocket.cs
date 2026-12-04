@@ -9,18 +9,25 @@ namespace MilkMaker.Items
         [SerializeField] private ItemHolder _holder;
         [SerializeField] private Transform _anchor;
 
+        [Header("Storage")]
+        [SerializeField] private bool _isStorageOnly;
+
         public Bucket OccupiedBucket { get; private set; }
 
         private UpgradeService _upgrades;
         private int _stallId = -1;
 
         public bool AllowsManualMilking =>
+            !_isStorageOnly &&
             _upgrades != null &&
             _upgrades.IsStallUnlocked(_stallId) &&
             !_upgrades.IsAutomaticDeliveryUnlocked(_stallId);
 
         public bool IsOccupied =>
             OccupiedBucket != null;
+
+        public bool AllowsPlacement =>
+            _isStorageOnly || AllowsManualMilking;
 
         public void Interact()
         {
@@ -42,7 +49,7 @@ namespace MilkMaker.Items
                 bucket == null ||
                 IsOccupied ||
                 !bucket.IsHeld ||
-                !AllowsManualMilking)
+                !AllowsPlacement)
             {
                 return false;
             }

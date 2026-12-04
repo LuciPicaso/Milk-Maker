@@ -17,7 +17,7 @@ MonoBehaviour:
   _basePrice: 15
   _priceGrowth: 1.3
   _maxLevel: 8
-  _valuePerLevel: 2
+  _valuePerLevel: 4
   _milestoneStep: 5
   _milestoneMultiplier: 2
   _qualityMultipliers:
