@@ -10648,6 +10648,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MilkMaker.Items.BucketSocket
   _holder: {fileID: 0}
   _anchor: {fileID: 9097863758138170329}
+  _isStorageOnly: 0
 --- !u!65 &9093558434506094641
 BoxCollider:
   m_ObjectHideFlags: 0

@@ -328,6 +328,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cow
       objectReference: {fileID: 0}
+    - target: {fileID: 6346244174694738055, guid: 177b77eb95914f44daf61dff302e56de, type: 3}
+      propertyPath: _holder
+      value: 
+      objectReference: {fileID: 6903757904468829267}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31159,6 +31163,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 285176687279574292, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.15
+      objectReference: {fileID: 0}
     - target: {fileID: 2899331998391412046, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
       propertyPath: _economy
       value: 
@@ -31215,22 +31223,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ConveyorSystem
       objectReference: {fileID: 0}
-    - target: {fileID: 7372468625183669582, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
-      propertyPath: m_Size.y
-      value: 0.117156774
-      objectReference: {fileID: 0}
-    - target: {fileID: 7372468625183669582, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
-      propertyPath: m_Center.y
-      value: 0.085526064
-      objectReference: {fileID: 0}
     - target: {fileID: 8872770244150863579, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
       propertyPath: _holder
       value: 
       objectReference: {fileID: 6903757904468829267}
-    - target: {fileID: 8872770244150863579, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
-      propertyPath: _isStorageOnly
-      value: 1
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

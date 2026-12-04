@@ -49,7 +49,7 @@ namespace MilkMaker.Items
                 bucket == null ||
                 IsOccupied ||
                 !bucket.IsHeld ||
-                !AllowsManualMilking)
+                !AllowsPlacement)
             {
                 return false;
             }
