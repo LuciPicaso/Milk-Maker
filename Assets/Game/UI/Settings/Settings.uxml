@@ -1,0 +1,54 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+
+    <Style src="../Victory/VictoryScreen.uss" />
+    <Style src="Settings.uss" />
+
+    <ui:VisualElement class="victory-panel">
+
+        <ui:Label text="SETTINGS"
+                  class="victory-title" />
+
+        <ui:VisualElement class="settings-section">
+
+            <ui:Label text="MOUSE SENSITIVITY"
+                      class="description" />
+
+            <ui:Label name="sensitivity-value"
+                      class="settings-value" />
+
+            <ui:Slider name="sensitivity-slider"
+                       low-value="0.02"
+                       high-value="0.3"
+                       class="settings-slider" />
+
+        </ui:VisualElement>
+
+        <ui:VisualElement class="settings-section">
+
+            <ui:Label text="MASTER VOLUME"
+                      class="description" />
+
+            <ui:Label name="volume-value"
+                      class="settings-value" />
+
+            <ui:Slider name="volume-slider"
+                       low-value="0"
+                       high-value="1"
+                       class="settings-slider" />
+
+        </ui:VisualElement>
+
+        <ui:Button name="reset-button"
+                   text="RESET DEFAULTS"
+                   class="menu-button" />
+
+        <ui:Button name="settings-back-button"
+                   text="BACK"
+                   class="menu-button primary-button" />
+
+        <ui:Label text="MILK MAFIA INDUSTRIES"
+                  class="footer" />
+
+    </ui:VisualElement>
+
+</ui:UXML>

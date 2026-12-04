@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using MilkMaker.Settings;
 
 namespace MilkMaker.Player
 {
@@ -18,8 +19,6 @@ namespace MilkMaker.Player
         private float _gravity = -20f;
 
         [Header("Look")]
-        [SerializeField, Min(0f)]
-        private float _sensitivity = 0.12f;
 
         [SerializeField, Range(0f, 89f)]
         private float _pitchLimit = 85f;
@@ -82,9 +81,11 @@ namespace MilkMaker.Player
 
         private void UpdateLook(Vector2 delta)
         {
-            float yaw = delta.x * _sensitivity;
+            float sensitivity = GameSettings.MouseSensitivity;
+            
+            float yaw = delta.x * sensitivity;
 
-            _pitch -= delta.y * _sensitivity;
+            _pitch -= delta.y * sensitivity;
 
             _pitch = Mathf.Clamp(
                 _pitch,

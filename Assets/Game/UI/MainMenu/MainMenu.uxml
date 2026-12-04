@@ -1,5 +1,8 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements">
 
+    <ui:Template name="settings-template"
+             src="../Settings/Settings.uxml" />
+
     <Style src="../Victory/VictoryScreen.uss" />
 
     <ui:VisualElement class="victory-screen"
@@ -21,6 +24,10 @@
             <ui:Button name="help-button"
                        text="HOW TO PLAY"
                        class="menu-button" />
+
+            <ui:Button name="settings-button"
+                        text="SETTINGS"
+                        class="menu-button" />
 
             <ui:Button name="exit-button"
                        text="EXIT GAME"
@@ -94,6 +101,10 @@
                        class="menu-button" />
 
         </ui:VisualElement>
+
+        <ui:Instance template="settings-template"
+                    name="settings-page"
+                    style="display: none;" />
 
     </ui:VisualElement>
 

@@ -1,0 +1,36 @@
+.settings-section {
+    padding: 16px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+
+    background-color: #1b2517;
+
+    border-width: 2px;
+    border-color: #56634c;
+}
+
+.settings-value {
+    font-size: 24px;
+    color: #b5ec91;
+
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+
+    margin-top: 8px;
+}
+
+.settings-slider {
+    height: 38px;
+    margin-top: 8px;
+}
+
+.settings-slider .unity-base-slider__tracker {
+    height: 6px;
+    background-color: #56634c;
+}
+
+.settings-slider .unity-base-slider__dragger {
+    width: 18px;
+    height: 24px;
+    background-color: #b5ec91;
+}

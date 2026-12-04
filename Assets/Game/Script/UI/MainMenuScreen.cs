@@ -13,13 +13,16 @@ namespace MilkMaker.UI
 
         private VisualElement _mainPage;
         private VisualElement _helpPage;
+        private VisualElement _settingsPage;
 
         private Button _playButton;
         private Button _helpButton;
+        private Button _settingsButton;
         private Button _exitButton;
         private Button _backButton;
 
         private bool _isLeaving;
+        private SettingsPresenter _settingsPresenter;
 
         private void Start()
         {
@@ -36,6 +39,8 @@ namespace MilkMaker.UI
 
             _playButton = root?.Q<Button>("play-button");
             _helpButton = root?.Q<Button>("help-button");
+            _settingsPage = root?.Q<VisualElement>("settings-page");
+            _settingsButton = root?.Q<Button>("settings-button");
             _exitButton = root?.Q<Button>("exit-button");
             _backButton = root?.Q<Button>("back-button");
 
@@ -43,6 +48,8 @@ namespace MilkMaker.UI
                 _helpPage == null ||
                 _playButton == null ||
                 _helpButton == null ||
+                _settingsPage == null ||
+                _settingsButton == null ||
                 _exitButton == null ||
                 _backButton == null)
             {
@@ -54,8 +61,11 @@ namespace MilkMaker.UI
                 return;
             }
 
+            _settingsPresenter = new SettingsPresenter(_settingsPage, ShowMain);
+
             _playButton.clicked += Play;
             _helpButton.clicked += ShowHelp;
+            _settingsButton.clicked += ShowSettings;
             _exitButton.clicked += Exit;
             _backButton.clicked += ShowMain;
 
@@ -87,12 +97,23 @@ namespace MilkMaker.UI
         {
             _mainPage.style.display = DisplayStyle.None;
             _helpPage.style.display = DisplayStyle.Flex;
+            _settingsPage.style.display = DisplayStyle.None;
         }
 
         private void ShowMain()
         {
             _helpPage.style.display = DisplayStyle.None;
             _mainPage.style.display = DisplayStyle.Flex;
+            _settingsPage.style.display = DisplayStyle.None;
+        }
+
+        private void ShowSettings()
+        {
+            _mainPage.style.display = DisplayStyle.None;
+            _helpPage.style.display = DisplayStyle.None;
+            _settingsPage.style.display = DisplayStyle.Flex;
+
+            _settingsPresenter.Refresh();
         }
 
         private void Exit()
@@ -117,11 +138,16 @@ namespace MilkMaker.UI
             if (_helpButton != null)
                 _helpButton.clicked -= ShowHelp;
 
+            if (_settingsButton != null)
+                _settingsButton.clicked -= ShowSettings;
+
             if (_exitButton != null)
                 _exitButton.clicked -= Exit;
 
             if (_backButton != null)
                 _backButton.clicked -= ShowMain;
+
+            _settingsPresenter?.Dispose();
         }
     }
 }
