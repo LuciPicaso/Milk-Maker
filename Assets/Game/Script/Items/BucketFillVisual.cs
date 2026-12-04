@@ -92,7 +92,7 @@ namespace MilkMaker.Items
             Vector3 localScale = _milkSurface.localScale;
 
             localScale.x = scale.x;
-            localScale.z = scale.y;
+            localScale.y = scale.y;
 
             _milkSurface.localScale = localScale;
 

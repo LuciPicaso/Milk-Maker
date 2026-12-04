@@ -67,7 +67,7 @@
             <ui:Label name="buy" text="BUY" class="buy" />
         </ui:VisualElement>
 
-        <ui:Label text="COW MAFIA INDUSTRIES"
+        <ui:Label text="MILK MAFIA INDUSTRIES"
                   class="footer" />
 
     </ui:VisualElement>

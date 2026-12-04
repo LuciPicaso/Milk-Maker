@@ -7,7 +7,7 @@
 
         <ui:VisualElement class="victory-panel">
 
-            <ui:Label text="C O W  M A F I A"
+            <ui:Label text="M I L K  M A F I A"
                       class="game-title" />
 
             <ui:Label text="DEBT CLEARED"
@@ -45,7 +45,7 @@
                        text="EXIT GAME"
                        class="menu-button" />
 
-            <ui:Label text="COW MAFIA INDUSTRIES"
+            <ui:Label text="MILK MAFIA INDUSTRIES"
                       class="footer" />
 
         </ui:VisualElement>
