@@ -31273,6 +31273,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2108953017703047697, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
+      propertyPath: _economy
+      value: 
+      objectReference: {fileID: 1944014007}
     - target: {fileID: 2823029301794032557, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _onPlaced.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 

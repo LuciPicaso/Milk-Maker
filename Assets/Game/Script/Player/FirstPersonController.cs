@@ -54,18 +54,12 @@ namespace MilkMaker.Player
 
         private void Update()
         {
+            if (Time.timeScale <= 0f)
+                return;
             Keyboard keyboard = Keyboard.current;
             Mouse mouse = Mouse.current;
 
-            if (keyboard != null &&
-                keyboard.escapeKey.wasPressedThisFrame)
-            {
-                SetCursorLocked(
-                    Cursor.lockState != CursorLockMode.Locked);
-
-                return;
-            }
-
+            
             bool hasControl =
                 Cursor.lockState == CursorLockMode.Locked;
 
@@ -82,7 +76,7 @@ namespace MilkMaker.Player
         private void UpdateLook(Vector2 delta)
         {
             float sensitivity = GameSettings.MouseSensitivity;
-            
+
             float yaw = delta.x * sensitivity;
 
             _pitch -= delta.y * sensitivity;

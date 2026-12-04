@@ -76,6 +76,9 @@ namespace MilkMaker.Tutorial
 
         private void LateUpdate()
         {
+            if (Time.timeScale <= 0f)
+                return;
+
             if (CurrentState == TutorialState.Introduction ||
                 CurrentState == TutorialState.Movement)
             {

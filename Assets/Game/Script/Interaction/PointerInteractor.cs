@@ -14,6 +14,9 @@ namespace MilkMaker.Interaction
 
         private void LateUpdate()
         {
+            if (Time.timeScale <= 0f)
+                return;
+                
             Mouse mouse = Mouse.current;
 
             if (_camera == null || mouse == null)

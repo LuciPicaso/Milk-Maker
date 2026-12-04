@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+
+    <ui:Template name="settings-template"
+                 src="Settings.uxml" />
+
+    <Style src="../Victory/VictoryScreen.uss" />
+
+    <ui:VisualElement name="pause-screen"
+                      class="victory-screen"
+                      style="display: none;">
+
+        <ui:Instance name="settings-page"
+                     template="settings-template" />
+
+    </ui:VisualElement>
+
+</ui:UXML>
