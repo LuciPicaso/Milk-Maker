@@ -242,7 +242,6 @@ GameObject:
   - component: {fileID: 8968092254605413639}
   - component: {fileID: 2823029301794032557}
   - component: {fileID: 8938084266883150825}
-  - component: {fileID: 3411115611288180808}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -390,24 +389,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e3541526b732e0f488aa77020979154b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MilkMaker.Statistics.RunStatistics
---- !u!114 &3411115611288180808
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4189796282078032042}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b121fc1d3c31f544a8cda4fb2f3f5524, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MilkMaker.Interaction.PointerInteractor
-  _camera: {fileID: 5342008750532635423}
-  _raycastMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  _maxDistance: 2.5
-  _statistics: {fileID: 8938084266883150825}
 --- !u!1 &4597488781701776618
 GameObject:
   m_ObjectHideFlags: 0
@@ -597,7 +578,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   _maxDistance: 100
-  _statistics: {fileID: 0}
+  _statistics: {fileID: 8938084266883150825}
 --- !u!1 &5630818008142843208
 GameObject:
   m_ObjectHideFlags: 0

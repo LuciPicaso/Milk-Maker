@@ -31163,10 +31163,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 285176687279574292, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -4.15
-      objectReference: {fileID: 0}
     - target: {fileID: 2899331998391412046, guid: 835275876342ebb4884a56051a42bc6a, type: 3}
       propertyPath: _economy
       value: 
@@ -31297,10 +31293,6 @@ PrefabInstance:
       propertyPath: _onPickedUp.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 958265962}
-    - target: {fileID: 3411115611288180808, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3438870562277385509, guid: 2297b730e27bc4b4ca0cac5031e84669, type: 3}
       propertyPath: _economy
       value: 
